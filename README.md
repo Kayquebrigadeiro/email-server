@@ -111,4 +111,4 @@ email_sender/
 
 ## 👨‍💻 Autor
 
-**Kayque Gregório** — [LinkedIn](https://www.linkedin.com/in/kayque-gregorio-b8a1133a4/) · [GitHub](https://github.com/Kayquebrigadeiro)
+**Kayque Moura Gregorio** — [LinkedIn](https://www.linkedin.com/in/kayque-gregorio-b8a1133a4/) · [GitHub](https://github.com/Kayquebrigadeiro)
